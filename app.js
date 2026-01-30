@@ -21,3 +21,7 @@ with
 node-version: 18
 - name: Run tests
 run: node app.js
+
+if (add(2, 3) !== 5) {
+    throw new Error("Test failed");
+}       
